@@ -11,10 +11,13 @@
   - Texto (1 párrafo)
 
 - Contenido
+  - Cada una:
+     - Título "Asiste a nuestros eventos"
+     - Imagen
+     - Breve párrafo
   - Eventos
   - Cursos
   - Artículos
-    - De editorial y expertos
 
 
 - Crea tu cuenta y participa
