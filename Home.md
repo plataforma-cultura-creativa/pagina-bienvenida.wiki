@@ -12,9 +12,11 @@
 
 - Contenido
   - Cada una:
-     - Título "Asiste a nuestros eventos"
-     - Imagen
-     - Breve párrafo
+     - Link
+       - Título "Asiste a nuestros eventos"
+       - Imagen
+       - Breve párrafo
+       - Botón con frase
   - Eventos
   - Cursos
   - Artículos
